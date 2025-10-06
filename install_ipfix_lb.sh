@@ -92,4 +92,5 @@ sudo mkdir -p "$CONFIG_DIR"
 } | sudo tee "$CONFIG_FILE" > /dev/null
 
 echo "Конфигурация успешно записана в $CONFIG_FILE"
+cat $CONFIG_FILE
 echo "Готово!"
